@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego con Sonidos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game" width="800" height="600"></canvas>
+        
+        <div id="start-screen">
+            <h1>Juego de Niveles</h1>
+            <h2>por Gerardo Daniel Aldana Leiva</h2>
+            <button id="start-button">Comenzar Juego</button>
+        </div>
+        
+        <div id="end-screen">
+            <h1>¡Felicitaciones!</h1>
+            <h2>Gerardo Daniel Aldana Leiva</h2>
+            <p>Has completado todos los niveles.</p>
+            <button id="restart-button">Jugar de Nuevo</button>
+        </div>
+        
+        <div class="sound-control" id="sound-toggle">
+            <i class="fas fa-volume-up"></i>
+        </div>
+    </div>
+
+    <!-- Elementos de audio -->
+    <audio id="start-sound" src="sonido/inicio.mp3" preload="auto"></audio>
+    <audio id="star-sound" src="sonido/estrella.mp3" preload="auto"></audio>
+    <audio id="level-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3" preload="auto"></audio>
+    <audio id="win-sound" src="sonido/win.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
